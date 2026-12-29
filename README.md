@@ -10,7 +10,8 @@ Propuesta de web para el taller PH Autoservice, en Seuzach (Suiza), del grupo Pu
 
 ## Qué incluye
 
-- Una sola página con servicios, grúa, horario y ubicación.
+- Portada con servicios, grúa, horario y ubicación.
+- Una página para cada servicio (ocho en total).
 - Cita y grúa por WhatsApp.
 - Seis idiomas: español, alemán, francés, italiano, portugués e inglés.
 - Cabecera con tres fotos, carrusel de marcas y vídeo del taller.
